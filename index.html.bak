@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- ═══ SEO PRIMARY ═══ -->
+  <title>Travelez · The Travel Coven — Certifícate como Agente de Viajes y genera ingresos reales</title>
+  <meta name="description" content="Únete a The Travel Coven. Certifícate como agente de viajes con Archer Travel, construye tu marca personal y genera ingresos de 5 fuentes. Mentoría de 9 años en publicidad incluida. Por menos de $2 USD al día.">
+  <meta name="keywords" content="agente de viajes, certificación viajes, ganar dinero viajes, travel coven, archer travel, mentoría viajes, cruceros comisiones, trabajo remoto viajes, travelez">
+  <meta name="author" content="Macy — Travelez · The Travel Coven">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://travelez.com.mx/agentes">
+
+  <!-- ═══ OPEN GRAPH (WhatsApp, Facebook, Instagram) ═══ -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://travelez.com.mx/agentes">
+  <meta property="og:title" content="Travelez · The Travel Coven — Convierte tu amor por los viajes en tu negocio">
+  <meta property="og:description" content="Certifícate como agente de viajes, construye tu marca personal y genera ingresos de 5 fuentes. Mentoría real incluida. Solo quedan 4 lugares disponibles este mes.">
+  <meta property="og:image" content="https://travelez.com.mx/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Travel Coven — Travelez con Macy">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Travelez · The Travel Coven">
+
+  <!-- ═══ TWITTER CARD ═══ -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@travelezviajes">
+  <meta name="twitter:creator" content="@travelezviajes">
+  <meta name="twitter:title" content="The Travel Coven — Convierte tu amor por los viajes en tu negocio">
+  <meta name="twitter:description" content="Certifícate, crea contenido y genera ingresos de 5 fuentes. Mentoría real de 9 años en publicidad. Solo 4 lugares disponibles.">
+  <meta name="twitter:image" content="https://travelez.com.mx/og-image.jpg">
+
+  <!-- ═══ SCHEMA.ORG STRUCTURED DATA ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "The Travel Coven — Certificación de Agente de Viajes",
+    "description": "Certifícate como agente de viajes con Archer Travel, construye tu marca personal y genera ingresos de 5 fuentes. Mentoría personalizada de 9 años en publicidad incluida.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Travelez — The Travel Coven",
+      "url": "https://travelez.com.mx",
+      "sameAs": "https://www.tiktok.com/@travelezviajes"
+    },
+    "instructor": {
+      "@type": "Person",
+      "name": "Macy",
+      "jobTitle": "Agente de Viajes Certificada & Mentora Digital",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Archer Travel Service"
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "49",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/LimitedAvailability",
+      "validFrom": "2026-01-01",
+      "url": "https://travelez.com.mx/agentes"
+    }
+  }
+  </script>
+
+  <!-- ═══ FONTS ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- ═══ FAVICON placeholder ═══ -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <style>
+    /* ════════════════════════════════════════
+       RESET & ROOT VARIABLES
+    ════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { 
+      background: #FAF7F2; 
+      font-family: 'Inter', sans-serif; 
+      color: #1C1225; 
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    button { cursor: pointer; font-family: inherit; }
+    a { color: inherit; text-decoration: none; }
+
+    :root {
+      --red:    #C41E1E;
+      --lila:   #B39DDB;
+      --blue:   #5B8FA8;
+      --gold:   #C8960A;
+      --yellow: #F9EFA0;
+      --white:  #F5F0E8;
+      --cream:  #FAF7F2;
+      --dark:   #1C1225;
+      --black:  #0a0a0a;
+
+      --max-w: 480px;
+      --pad-x: clamp(16px, 5vw, 22px);
+
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans:  'Syne', sans-serif;
+      --font-body:  'Inter', system-ui, sans-serif;
+    }
+
+    /* ════════════════════════════════════════
+       ANIMATIONS
+    ════════════════════════════════════════ */
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(196,30,30,.45); }
+      70%       { box-shadow: 0 0 0 12px rgba(196,30,30,0); }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-7px); }
+    }
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: .25; transform: scale(1); }
+      50%       { opacity: 1;   transform: scale(1.35); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25%       { transform: translateX(-2px); }
+      75%       { transform: translateX(2px); }
+    }
+    @keyframes shimmer {
+      0%, 100% { opacity: .55; }
+      50%       { opacity: 1; }
+    }
+    @keyframes countUp {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    /* ════════════════════════════════════════
+       PAGE WRAPPER
+    ════════════════════════════════════════ */
+    .page {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      background: var(--cream);
+      min-height: 100vh;
+      position: relative;
+    }
+
+    /* ════════════════════════════════════════
+       FLOATING CTA
+    ════════════════════════════════════════ */
+    .fcta {
+      position: fixed;
+      bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 100%; max-width: var(--max-w);
+      z-index: 500;
+      padding: 8px 16px 14px;
+      background: linear-gradient(to top, var(--cream) 60%, transparent);
+      pointer-events: none;
+    }
+    .fcta__btn {
+      pointer-events: all;
+      background: var(--red);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 15px 20px;
+      border-radius: 50px;
+      border: none;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      letter-spacing: .3px;
+      animation: pulse 2.5s infinite;
+      transition: transform .15s, box-shadow .15s;
+    }
+    .fcta__btn:hover {
+      transform: scale(1.02);
+      animation: none;
+      box-shadow: 0 6px 28px rgba(196,30,30,.45);
+    }
+    .fcta__btn:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 2px;
+    }
+    .fcta__ico {
+      width: 22px; height: 22px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 800; color: #fff;
+      flex-shrink: 0;
+    }
+    .fcta__note {
+      font-size: 9px; color: #aaa;
+      text-align: center; margin-top: 5px;
+      letter-spacing: .5px;
+      pointer-events: none;
+    }
+
+    /* ════════════════════════════════════════
+       NAV
+    ════════════════════════════════════════ */
+    .nav {
+      background: rgba(10,10,10,.97);
+      border-bottom: 1px solid #1e1e1e;
+      padding: 11px var(--pad-x);
+      display: flex; align-items: center; justify-content: space-between;
+      position: sticky; top: 0; z-index: 100;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .nav__logo {
+      display: flex; align-items: center; gap: 8px;
+    }
+    .nav__wordmark {
+      font-family: var(--font-sans);
+      font-size: 18px; font-weight: 800;
+      letter-spacing: -.3px; color: #F5F0E8;
+    }
+    .nav__wordmark span { color: var(--lila); }
+    .nav__sep { width: 1px; height: 14px; background: #333; margin: 0 6px; }
+    .nav__sub { font-size: 9px; letter-spacing: 1.5px; color: #444; text-transform: uppercase; }
+    .nav__btn {
+      background: var(--red); color: #fff;
+      font-size: 9px; font-weight: 700; letter-spacing: 1px;
+      padding: 7px 14px; border-radius: 50px; border: none;
+      transition: opacity .2s;
+      min-height: 36px; min-width: 80px;
+    }
+    .nav__btn:hover { opacity: .85; }
+
+    /* ════════════════════════════════════════
+       HERO
+    ════════════════════════════════════════ */
+    .hero {
+      background: var(--dark);
+      position: relative; overflow: hidden;
+      min-height: 520px;
+    }
+    .hero__bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(179,157,219,.12) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 20%, rgba(196,30,30,.15) 0%, transparent 45%),
+        radial-gradient(ellipse at 60% 80%, rgba(91,143,168,.1) 0%, transparent 40%),
+        var(--dark);
+    }
+    .hero__grid {
+      position: absolute; inset: 0; pointer-events: none;
+      opacity: .04;
+      background-image:
+        linear-gradient(rgba(255,255,255,.8) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.8) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .hero__stars { position: absolute; inset: 0; pointer-events: none; }
+    .hero__circle {
+      position: absolute; border-radius: 50%; pointer-events: none;
+    }
+    .hero__circle--1 {
+      width: 300px; height: 300px;
+      border: 1px solid rgba(179,157,219,.06);
+      bottom: -100px; right: -80px;
+    }
+    .hero__circle--2 {
+      width: 160px; height: 160px;
+      border: 1px solid rgba(196,30,30,.06);
+      top: -40px; left: -60px;
+    }
+
+    .hero__content {
+      position: relative; z-index: 3;
+      padding: 28px var(--pad-x) 0;
+    }
+    .hero__trust {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 50px; padding: 5px 12px;
+      margin-bottom: 18px;
+    }
+    .hero__trust-dot {
+      width: 5px; height: 5px;
+      background: var(--yellow); border-radius: 50%;
+      animation: twinkle 2s infinite;
+    }
+    .hero__trust-txt {
+      font-size: 9px; letter-spacing: 1.5px;
+      color: rgba(255,255,255,.6); text-transform: uppercase;
+    }
+    .hero__eyebrow {
+      font-size: 10px; color: rgba(255,255,255,.45);
+      letter-spacing: 1px; margin-bottom: 8px;
+      display: block; text-transform: uppercase;
+    }
+    .hero__h1 {
+      font-family: var(--font-serif);
+      font-weight: 900; line-height: .95; color: #fff;
+      margin-bottom: 12px;
+      animation: fadeUp .8s ease both;
+    }
+    .hero__h1-sm {
+      font-size: 13px; font-weight: 400;
+      color: rgba(255,255,255,.5);
+      display: block; margin-bottom: 6px;
+      font-family: var(--font-body); letter-spacing: .5px;
+    }
+    .hero__h1-big {
+      font-size: clamp(36px, 10vw, 44px);
+      display: block; line-height: .95;
+    }
+    .hero__h1-big em { font-style: italic; color: var(--yellow); }
+
+    .hero__proof {
+      display: flex; align-items: center; gap: 8px;
+      margin: 14px 0 20px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 10px; padding: 10px 12px;
+      animation: fadeUp .8s .3s ease both;
+      opacity: 0; animation-fill-mode: forwards;
+    }
+    .hero__proof-av {
+      width: 30px; height: 30px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--lila), var(--blue));
+      border: 2px solid rgba(255,255,255,.3);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-sans); font-size: 10px; font-weight: 800;
+      color: #fff; flex-shrink: 0;
+    }
+    .hero__proof-txt {
+      font-size: 11px; color: rgba(255,255,255,.75); line-height: 1.45; flex: 1;
+    }
+    .hero__proof-txt strong { color: #fff; }
+
+    .hero__btns {
+      display: flex; flex-direction: column; gap: 9px;
+      margin-bottom: 24px;
+      animation: fadeUp .8s .5s ease both;
+      opacity: 0; animation-fill-mode: forwards;
+    }
+    .hero__btn-main {
+      background: var(--red); color: #fff;
+      font-size: 12px; font-weight: 700;
+      padding: 14px 18px; border-radius: 50px; border: none;
+      width: 100%; display: flex; align-items: center; justify-content: center; gap: 9px;
+      transition: transform .15s, box-shadow .15s;
+      min-height: 48px;
+    }
+    .hero__btn-main:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 24px rgba(196,30,30,.4);
+    }
+    .hero__btn-ico {
+      width: 20px; height: 20px; background: #25D366;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 800; color: #fff; flex-shrink: 0;
+    }
+    .hero__btn-ghost {
+      background: rgba(255,255,255,.06); color: rgba(255,255,255,.85);
+      font-size: 11px; font-weight: 600;
+      padding: 12px 18px; border-radius: 50px;
+      border: 1px solid rgba(255,255,255,.18);
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      transition: background .25s, border-color .25s, transform .2s;
+      min-height: 44px;
+    }
+    .hero__btn-ghost:hover {
+      background: rgba(255,255,255,.1);
+      border-color: rgba(255,255,255,.4);
+      color: #fff; transform: translateY(-1px);
+    }
+    .hero__btn-arrow {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15);
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 10px; flex-shrink: 0;
+      animation: shimmer 2s ease-in-out infinite;
+    }
+    .hero__micro {
+      font-size: 9px; color: rgba(255,255,255,.3);
+      text-align: center; letter-spacing: .5px;
+    }
+
+    .hero__photo {
+      height: 180px; display: flex; align-items: flex-end;
+      justify-content: space-between; padding: 0 var(--pad-x);
+      position: relative;
+    }
+    .hero__photo-grad {
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, transparent 0%, rgba(10,10,10,.85) 100%);
+    }
+    .hero__avatar-zone {
+      position: relative; z-index: 2;
+      padding-bottom: 14px; text-align: center;
+    }
+    .hero__avatar-ring {
+      width: 94px; height: 94px; border-radius: 50%;
+      background: linear-gradient(135deg, rgba(179,157,219,.25), rgba(91,143,168,.25));
+      border: 2px solid rgba(179,157,219,.35);
+      display: flex; align-items: center; justify-content: center;
+      animation: floatY 3.5s ease-in-out infinite;
+    }
+    .hero__avatar {
+      width: 84px; height: 84px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--lila) 0%, var(--blue) 100%);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-serif); font-size: 28px; color: #fff;
+      overflow: hidden;
+    }
+    .hero__avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .hero__avatar-lbl {
+      font-size: 8px; letter-spacing: 1.5px;
+      color: rgba(255,255,255,.3); text-transform: uppercase; margin-top: 6px;
+    }
+    .hero__deco-float {
+      position: relative; z-index: 2;
+      padding-bottom: 18px; display: flex; flex-direction: column;
+      align-items: flex-end; gap: 7px;
+    }
+    .hero__deco-item {
+      display: flex; align-items: center; gap: 5px;
+      background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1);
+      border-radius: 50px; padding: 5px 10px;
+      font-size: 10px; color: rgba(255,255,255,.7); white-space: nowrap;
+    }
+    .hero__deco-item:nth-child(1) { animation: floatY 2.8s ease-in-out infinite; }
+    .hero__deco-item:nth-child(2) { animation: floatY 3.4s .5s ease-in-out infinite; }
+    .hero__deco-item:nth-child(3) { animation: floatY 2.6s 1s ease-in-out infinite; }
+
+    /* ════════════════════════════════════════
+       WAVE TRANSITION hero → cream
+    ════════════════════════════════════════ */
+    .hero-wave {
+      background: var(--dark);
+      position: relative; line-height: 0; display: block;
+    }
+    .hero-wave svg { display: block; width: 100%; }
+
+    /* ════════════════════════════════════════
+       BRIDGE PHRASE
+    ════════════════════════════════════════ */
+    .bridge {
+      background: var(--cream);
+      padding: 20px var(--pad-x) 0;
+    }
+    .bridge__inner {
+      display: flex; align-items: center; gap: 12px;
+    }
+    .bridge__line {
+      flex: 1; height: 1px;
+      background: linear-gradient(to right, transparent, #d8d4ce);
+    }
+    .bridge__line--right {
+      background: linear-gradient(to left, transparent, #d8d4ce);
+    }
+    .bridge__text {
+      font-size: 11px; color: #aaa; font-style: italic;
+      text-align: center; white-space: nowrap;
+    }
+
+    /* ════════════════════════════════════════
+       TICKER
+    ════════════════════════════════════════ */
+    .ticker { background: var(--red); padding: 9px 0; overflow: hidden; }
+    .ticker__inner {
+      display: inline-block; white-space: nowrap;
+      animation: ticker 20s linear infinite;
+    }
+    .ticker__item {
+      display: inline-block; font-size: 9px; font-weight: 700;
+      letter-spacing: 2.5px; color: rgba(255,255,255,.85);
+      text-transform: uppercase; margin-right: 22px;
+    }
+    .ticker__dot {
+      display: inline-block; width: 4px; height: 4px;
+      background: var(--yellow); border-radius: 50%;
+      vertical-align: middle; margin-right: 22px; opacity: .8;
+    }
+
+    /* ════════════════════════════════════════
+       STATS BAR
+    ════════════════════════════════════════ */
+    .stats { display: flex; background: #111; }
+    .stat {
+      flex: 1; text-align: center; padding: 16px 4px;
+      border-right: 1px solid #1c1c1c;
+    }
+    .stat:last-child { border-right: none; }
+    .stat__num {
+      font-family: var(--font-sans); font-size: 20px; font-weight: 800;
+      background: linear-gradient(135deg, var(--yellow), var(--gold));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .stat__lbl { font-size: 9px; color: #555; line-height: 1.4; margin-top: 3px; }
+
+    /* ════════════════════════════════════════
+       SECTION UTILITIES
+    ════════════════════════════════════════ */
+    .sec { padding: 36px var(--pad-x); }
+    .sec--dark { background: var(--dark); }
+    .sec--cream { background: var(--cream); }
+    .sec--white { background: #fff; }
+    .sec--black { background: var(--black); }
+
+    .sec__tag {
+      font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase;
+      color: var(--red); margin-bottom: 10px; display: block;
+    }
+    .sec__tag--lila { color: var(--lila); }
+    .sec__h2 {
+      font-family: var(--font-serif); font-size: clamp(24px, 7vw, 30px);
+      font-weight: 900; line-height: 1.05; color: var(--dark); margin-bottom: 8px;
+    }
+    .sec__h2 em { font-style: italic; color: var(--red); }
+    .sec__h2--white { color: #fff; }
+    .sec__h2--white em { color: var(--yellow); }
+
+    /* ════════════════════════════════════════
+       PAIN CARDS (Transformaciones)
+    ════════════════════════════════════════ */
+    .pain-sec {
+      background: var(--cream);
+      padding: 36px var(--pad-x);
+      position: relative; overflow: hidden;
+    }
+    .pain-sec__sticker {
+      position: absolute; pointer-events: none; opacity: .08; font-size: 44px;
+    }
+    .pain-cards { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+    .pain-card {
+      background: #fff; border-radius: 12px; overflow: hidden;
+      border: 1px solid #ede9e2;
+      box-shadow: 0 2px 12px rgba(0,0,0,.05);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .pain-card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.1); }
+    .pain-card__top {
+      background: var(--red); padding: 11px 14px;
+      display: flex; align-items: flex-start; gap: 10px;
+    }
+    .pain-card__ico { font-size: 15px; flex-shrink: 0; margin-top: 1px; }
+    .pain-card__before { font-size: 12px; color: rgba(255,255,255,.9); line-height: 1.55; font-style: italic; flex: 1; }
+    .pain-card__bot { padding: 11px 14px; display: flex; align-items: flex-start; gap: 10px; }
+    .pain-card__check {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: linear-gradient(135deg, rgba(179,157,219,.25), rgba(91,143,168,.25));
+      border: 1px solid rgba(179,157,219,.4);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 9px; flex-shrink: 0; margin-top: 1px;
+    }
+    .pain-card__after { font-size: 12px; color: #444; line-height: 1.55; flex: 1; }
+
+    /* ════════════════════════════════════════
+       DESTINATION STRIP
+    ════════════════════════════════════════ */
+    .dest-bar {
+      background: #111; padding: 12px var(--pad-x);
+      display: flex; align-items: center; gap: 10px;
+    }
+    .dest-bar__line { flex: 1; height: 1px; background: #222; }
+    .dest-bar__txt { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: #444; white-space: nowrap; }
+    .dest-strip { display: flex; height: 96px; }
+    .dest {
+      flex: 1; position: relative; overflow: hidden;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      cursor: pointer; transition: flex .3s ease;
+    }
+    .dest:hover, .dest:focus { flex: 1.7; outline: none; }
+    .dest__bg {
+      position: absolute; inset: 0;
+      background-size: cover; background-position: center;
+      transition: transform .4s ease;
+    }
+    .dest:hover .dest__bg, .dest:focus .dest__bg { transform: scale(1.08); }
+    .dest__overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.7) 0%, rgba(0,0,0,.2) 100%); }
+    .dest--1 .dest__bg { background: linear-gradient(160deg, #0d2a4a, #1a4a7a, #0d2040); }
+    .dest--2 .dest__bg { background: linear-gradient(160deg, #4a0d0d, #7a1a2a, #3a0d20); }
+    .dest--3 .dest__bg { background: linear-gradient(160deg, #0d3a1a, #1a5a2a, #0d2a14); }
+    .dest--4 .dest__bg { background: linear-gradient(160deg, #2a2040, #4a3a70, #1a1430); }
+    .dest__content { position: relative; z-index: 2; text-align: center; }
+    .dest__emoji { font-size: 22px; display: block; margin-bottom: 3px; transition: transform .3s; }
+    .dest:hover .dest__emoji, .dest:focus .dest__emoji { transform: scale(1.2); }
+    .dest__name { font-size: 9px; font-weight: 700; color: rgba(255,255,255,.85); letter-spacing: .8px; text-transform: uppercase; }
+
+    /* ════════════════════════════════════════
+       TESTIMONIALS
+    ════════════════════════════════════════ */
+    .testi-sec { background: var(--cream); padding: 36px var(--pad-x); }
+
+    /* WA Screenshots */
+    .wa-strip { display: flex; flex-direction: column; gap: 8px; margin: 18px 0; }
+    .wa-card {
+      background: #fff; border-radius: 10px;
+      border: 1px solid #e8e4de; overflow: hidden;
+      display: flex; align-items: stretch;
+    }
+    .wa-card__bar { width: 4px; background: #25D366; flex-shrink: 0; }
+    .wa-card__inner { padding: 11px 12px; flex: 1; }
+    .wa-card__head { display: flex; align-items: center; gap: 7px; margin-bottom: 5px; }
+    .wa-card__av {
+      width: 26px; height: 26px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-sans); font-size: 9px; font-weight: 800;
+      color: #fff; flex-shrink: 0;
+    }
+    .wa-card__name { font-size: 11px; font-weight: 700; color: var(--dark); }
+    .wa-card__city { font-size: 9px; color: #aaa; margin-left: 3px; }
+    .wa-card__bubble {
+      background: #e8fce8; border-radius: 0 8px 8px 8px;
+      padding: 8px 10px; font-size: 11px; color: #1a3a1a; line-height: 1.55;
+      position: relative; margin-left: 4px;
+    }
+    .wa-card__bubble::before {
+      content: ''; position: absolute; left: -6px; top: 0;
+      border: 6px solid transparent;
+      border-right-color: #e8fce8; border-top-color: #e8fce8;
+    }
+    .wa-card__time { font-size: 9px; color: #aaa; margin-top: 5px; text-align: right; }
+
+    /* Testimonial cards */
+    .testi-grid { display: flex; flex-direction: column; gap: 12px; }
+    .tcard {
+      background: #fff; border-radius: 14px; padding: 18px;
+      border: 1px solid #ede9e2;
+      box-shadow: 0 2px 12px rgba(0,0,0,.06);
+      position: relative; overflow: hidden;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .tcard:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.1); }
+    .tcard__stripe { position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+    .tcard__stripe--r { background: linear-gradient(90deg, var(--red), #e85555); }
+    .tcard__stripe--l { background: linear-gradient(90deg, var(--lila), var(--blue)); }
+    .tcard__stripe--y { background: linear-gradient(90deg, var(--gold), var(--yellow)); }
+    .tcard__head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+    .tcard__av {
+      width: 44px; height: 44px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-sans); font-size: 14px; font-weight: 800;
+      color: #fff; flex-shrink: 0; border: 2px solid;
+    }
+    .tcard__av--r { background: linear-gradient(135deg, var(--red), #e85555); border-color: rgba(196,30,30,.3); }
+    .tcard__av--l { background: linear-gradient(135deg, var(--lila), var(--blue)); border-color: rgba(179,157,219,.4); }
+    .tcard__av--y { background: linear-gradient(135deg, var(--gold), #e8a020); border-color: rgba(200,150,10,.3); }
+    .tcard__name { font-size: 14px; font-weight: 700; color: var(--dark); }
+    .tcard__role { font-size: 10px; color: #aaa; margin-top: 2px; line-height: 1.4; }
+    .tcard__tag {
+      display: inline-block; font-size: 9px; font-weight: 700;
+      padding: 3px 8px; border-radius: 50px; margin-top: 4px; letter-spacing: .3px;
+    }
+    .tcard__tag--r { background: rgba(196,30,30,.07); color: var(--red); border: 1px solid rgba(196,30,30,.2); }
+    .tcard__tag--l { background: rgba(179,157,219,.1); color: #7a6da0; border: 1px solid rgba(179,157,219,.3); }
+    .tcard__tag--y { background: rgba(200,150,10,.08); color: var(--gold); border: 1px solid rgba(200,150,10,.2); }
+    .stars { display: flex; gap: 2px; margin-bottom: 8px; }
+    .star {
+      width: 11px; height: 11px;
+      background: linear-gradient(135deg, var(--yellow), var(--gold));
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    }
+    .tcard__txt { font-size: 12px; color: #555; line-height: 1.78; font-style: italic; }
+    .tcard__result {
+      background: var(--cream); border-radius: 8px; padding: 9px 12px;
+      margin-top: 12px; display: flex; align-items: center; gap: 8px;
+    }
+    .tcard__result-ico { font-size: 15px; flex-shrink: 0; }
+    .tcard__result-t { font-size: 11px; font-weight: 700; color: var(--dark); line-height: 1.3; }
+    .tcard__result-s { font-size: 10px; color: #aaa; margin-top: 1px; }
+
+    /* Sec bridge */
+    .sec-bridge { padding: 6px var(--pad-x) 20px; background: var(--cream); }
+    .sec-bridge__inner {
+      border-left: 2px solid var(--lila);
+      padding: 10px 14px;
+      background: rgba(179,157,219,.05);
+      border-radius: 0 8px 8px 0;
+    }
+    .sec-bridge__txt { font-size: 12px; color: #888; line-height: 1.65; font-style: italic; }
+    .sec-bridge__txt strong { color: var(--dark); font-style: normal; font-weight: 600; }
+
+    /* ════════════════════════════════════════
+       THE TRAVEL COVEN
+    ════════════════════════════════════════ */
+    .coven-sec {
+      background: var(--dark);
+      padding: 36px var(--pad-x);
+      position: relative; overflow: hidden;
+    }
+    .coven-sec__d1 {
+      position: absolute; width: 220px; height: 220px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(179,157,219,.08) 0%, transparent 65%);
+      top: -70px; right: -70px; pointer-events: none;
+    }
+    .coven-sec__d2 {
+      position: absolute; width: 160px; height: 160px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,150,10,.05) 0%, transparent 65%);
+      bottom: -50px; left: -50px; pointer-events: none;
+    }
+    .coven-sec__top { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .coven-sec__logo {
+      width: 76px; height: 76px; object-fit: contain;
+      animation: floatY 4s ease-in-out infinite; flex-shrink: 0;
+    }
+    .coven-sec__label { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--lila); margin-bottom: 6px; display: block; }
+    .coven-sec__title { font-family: var(--font-serif); font-size: 24px; font-weight: 900; color: #fff; line-height: 1.05; }
+    .coven-sec__title em { font-style: italic; color: var(--yellow); }
+    .coven-sec__body { font-size: 12px; color: #666; line-height: 1.75; margin-bottom: 18px; }
+    .coven-sec__body span { color: var(--lila); font-weight: 600; }
+    .coven-sec__counter {
+      background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07);
+      border-radius: 10px; padding: 14px 16px;
+      display: flex; align-items: center; gap: 14px; margin-bottom: 16px;
+    }
+    .coven-sec__num {
+      font-family: var(--font-sans); font-size: 30px; font-weight: 800;
+      background: linear-gradient(135deg, var(--yellow), var(--gold));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; line-height: 1;
+    }
+    .coven-sec__num-lbl { font-size: 11px; color: #555; line-height: 1.5; }
+    .coven-sec__num-lbl strong { color: #888; display: block; margin-bottom: 2px; }
+    .coven-sec__tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .coven-tag {
+      background: rgba(179,157,219,.08); border: 1px solid rgba(179,157,219,.18);
+      color: var(--lila); font-size: 10px; padding: 6px 12px; border-radius: 50px;
+    }
+
+    /* ════════════════════════════════════════
+       ECOSISTEMA
+    ════════════════════════════════════════ */
+    .eco { background: var(--black); }
+    .eco__header {
+      background: var(--red); padding: 30px var(--pad-x) 0;
+      position: relative; overflow: hidden;
+    }
+    .eco__header-grid {
+      position: absolute; inset: 0; opacity: .05; pointer-events: none;
+      background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+    .eco__header-circle {
+      position: absolute; width: 200px; height: 200px; border-radius: 50%;
+      background: rgba(0,0,0,.15); bottom: -60px; right: -60px; pointer-events: none;
+    }
+    .eco__header-content { position: relative; z-index: 1; }
+    .eco__h { font-family: var(--font-serif); font-size: 24px; font-weight: 900; color: #fff; line-height: 1.05; margin-bottom: 8px; }
+    .eco__h span { font-style: italic; color: var(--yellow); }
+    .eco__sub { font-size: 12px; color: rgba(255,255,255,.65); line-height: 1.75; padding-bottom: 26px; }
+    .eco__fade { height: 30px; background: linear-gradient(to bottom, var(--red), var(--black)); }
+    .eco__body { padding: 4px var(--pad-x) 30px; }
+
+    .eco-label { display: flex; align-items: center; gap: 10px; margin: 18px 0 12px; }
+    .eco-label__line { flex: 1; height: 1px; background: #1e1e1e; }
+    .eco-label__txt { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; white-space: nowrap; }
+    .eco-label--main .eco-label__txt { color: var(--yellow); }
+    .eco-label--comp .eco-label__txt { color: var(--lila); }
+    .eco-label--opt  .eco-label__txt { color: var(--blue); }
+
+    /* Main income card */
+    .mc {
+      background: #111; border: 2px solid rgba(200,150,10,.28); border-radius: 12px; overflow: hidden;
+    }
+    .mc__top { background: rgba(200,150,10,.07); padding: 15px 16px; }
+    .mc__badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: linear-gradient(135deg, var(--yellow), #e8c840);
+      color: #5a3a00; font-size: 9px; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; padding: 4px 10px; border-radius: 50px; margin-bottom: 9px;
+    }
+    .mc__title { font-family: var(--font-sans); font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 4px; }
+    .mc__body { font-size: 11px; color: #888; line-height: 1.65; margin-bottom: 11px; }
+    .mc__commission {
+      background: rgba(200,150,10,.1); border: 1px solid rgba(200,150,10,.22);
+      border-radius: 8px; padding: 10px 12px;
+      display: flex; align-items: center; gap: 10px; margin-bottom: 11px;
+    }
+    .mc__comm-num { font-family: var(--font-sans); font-size: 22px; font-weight: 800; color: var(--yellow); flex-shrink: 0; }
+    .mc__comm-txt { font-size: 11px; color: #aaa; line-height: 1.5; }
+    .mc__comm-txt strong { color: var(--yellow); display: block; }
+    .mc__chips { display: flex; flex-wrap: wrap; gap: 5px; border-top: 1px solid rgba(200,150,10,.1); padding-top: 11px; }
+    .mc__chip { background: #0a0a0a; border: 1px solid #252525; border-radius: 50px; font-size: 9px; color: #777; padding: 4px 9px; }
+
+    /* Accordion */
+    .acc-stack { display: flex; flex-direction: column; gap: 7px; }
+    .acc {
+      background: #0f0f0f; border: 1px solid #1a1a1a;
+      border-radius: 10px; overflow: hidden; transition: border-color .2s;
+    }
+    .acc.is-open { border-color: #282828; }
+    .acc__q {
+      padding: 13px 14px; display: flex; align-items: center; gap: 11px;
+      cursor: pointer; user-select: none; transition: background .2s;
+      min-height: 60px;
+    }
+    .acc__q:hover { background: rgba(255,255,255,.02); }
+    .acc__ico {
+      width: 38px; height: 38px; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 17px; flex-shrink: 0;
+    }
+    .acc__ico--l { background: rgba(179,157,219,.1); border: 1px solid rgba(179,157,219,.2); }
+    .acc__ico--b { background: rgba(91,143,168,.1);  border: 1px solid rgba(91,143,168,.2); }
+    .acc__ico--lv{ background: rgba(179,157,219,.07); border: 1px solid rgba(179,157,219,.14); }
+    .acc__main { flex: 1; }
+    .acc__name { font-size: 12px; font-weight: 700; color: #f0ede8; margin-bottom: 2px; }
+    .acc__pills { display: flex; flex-wrap: wrap; gap: 4px; }
+    .acc__pill { background: #111; border: 1px solid #222; border-radius: 50px; font-size: 9px; color: #555; padding: 2px 7px; }
+    .acc__arr { font-size: 10px; color: #444; transition: transform .25s; flex-shrink: 0; }
+    .acc.is-open .acc__arr { transform: rotate(180deg); color: var(--lila); }
+    .acc__body { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+    .acc.is-open .acc__body { max-height: 200px; }
+    .acc__inner { padding: 0 14px 13px; }
+    .acc__desc { font-size: 11px; color: #777; line-height: 1.65; margin-bottom: 7px; }
+    .acc__how { display: flex; gap: 6px; align-items: flex-start; }
+    .acc__dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }
+    .acc__how-txt { font-size: 10px; color: #888; line-height: 1.55; }
+    .acc__how-txt strong { font-weight: 600; }
+
+    /* Optional income */
+    .opt {
+      background: rgba(91,143,168,.06); border: 1px solid rgba(91,143,168,.2);
+      border-radius: 10px; padding: 13px 14px;
+      display: flex; gap: 11px; align-items: flex-start;
+    }
+    .opt__ico {
+      width: 38px; height: 38px; border-radius: 9px;
+      background: rgba(91,143,168,.15); border: 1px solid rgba(91,143,168,.25);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 17px; flex-shrink: 0;
+    }
+    .opt__tag {
+      display: inline-block; background: rgba(91,143,168,.15); border: 1px solid rgba(91,143,168,.3);
+      color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: 1px;
+      text-transform: uppercase; padding: 3px 8px; border-radius: 50px; margin-bottom: 5px;
+    }
+    .opt__title { font-size: 12px; font-weight: 700; color: #f0ede8; margin-bottom: 3px; }
+    .opt__desc { font-size: 11px; color: #7a9aaa; line-height: 1.6; }
+
+    /* ════════════════════════════════════════
+       STEPS
+    ════════════════════════════════════════ */
+    .steps-sec {
+      background: var(--cream); padding: 36px var(--pad-x);
+      position: relative; overflow: hidden;
+    }
+    .steps { margin-top: 22px; position: relative; }
+    .steps__line {
+      position: absolute; left: 18px; top: 20px; bottom: 20px; width: 2px;
+      background: linear-gradient(to bottom, var(--red), var(--lila), var(--blue));
+      border-radius: 2px;
+    }
+    .step { display: flex; gap: 16px; padding: 15px 0; align-items: flex-start; position: relative; z-index: 1; }
+    .step:last-child { padding-bottom: 0; }
+    .step__num {
+      width: 38px; height: 38px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-sans); font-size: 15px; font-weight: 800;
+      flex-shrink: 0; background: #fff; border: 2px solid;
+      box-shadow: 0 2px 10px rgba(0,0,0,.08);
+      min-width: 38px;
+    }
+    .step__num--1 { border-color: var(--red); color: var(--red); }
+    .step__num--2 { border-color: var(--lila); color: var(--lila); }
+    .step__num--3 { border-color: var(--blue); color: var(--blue); }
+    .step__title { font-size: 13px; font-weight: 700; color: var(--dark); margin-bottom: 3px; }
+    .step__body { font-size: 11px; color: #888; line-height: 1.65; }
+
+    /* ════════════════════════════════════════
+       MACY
+    ════════════════════════════════════════ */
+    .macy-sec {
+      background: var(--dark); padding: 36px var(--pad-x);
+      position: relative; overflow: hidden;
+    }
+    .macy-sec__d1 {
+      position: absolute; width: 280px; height: 280px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(179,157,219,.07) 0%, transparent 60%);
+      top: -80px; right: -80px; pointer-events: none;
+    }
+    .macy-sec__d2 {
+      position: absolute; width: 180px; height: 180px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,150,10,.04) 0%, transparent 60%);
+      bottom: -50px; left: -50px; pointer-events: none;
+    }
+    .macy-sec__head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+    .macy-sec__av-wrap { position: relative; flex-shrink: 0; }
+    .macy-sec__av {
+      width: 70px; height: 70px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--lila) 0%, var(--blue) 100%);
+      border: 3px solid rgba(179,157,219,.4);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-serif); font-size: 24px; color: #fff;
+      overflow: hidden;
+    }
+    .macy-sec__av img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+    .macy-sec__av-badge {
+      position: absolute; bottom: -3px; right: -3px;
+      background: var(--red); border: 2px solid var(--dark); border-radius: 50%;
+      width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; font-size: 10px;
+    }
+    .macy-sec__name { font-family: var(--font-serif); font-size: 22px; font-weight: 900; color: #fff; line-height: 1.05; }
+    .macy-sec__name em { font-style: italic; color: var(--yellow); }
+    .macy-sec__handle { font-size: 10px; color: var(--lila); margin-top: 3px; }
+    .macy-sec__role { font-size: 10px; color: #444; margin-top: 3px; line-height: 1.5; }
+    .macy-sec__quote {
+      border-left: 2px solid var(--lila); padding: 12px 14px;
+      background: rgba(179,157,219,.06); border-radius: 0 10px 10px 0;
+      margin-bottom: 14px; font-size: 12px; color: #d8d0f0; font-style: italic; line-height: 1.68;
+    }
+    .tiktok-embed {
+      background: #0f0f0f; border: 1px solid #1a1a1a;
+      border-radius: 10px; overflow: hidden; margin: 14px 0;
+    }
+    .tiktok-embed__top {
+      background: var(--dark); padding: 10px 12px;
+      display: flex; align-items: center; gap: 8px; border-bottom: 1px solid #1a1a1a;
+    }
+    .tiktok-embed__av {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--lila), var(--blue));
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-sans); font-size: 10px; font-weight: 800; color: #fff;
+    }
+    .tiktok-embed__handle { font-size: 11px; font-weight: 600; color: #f0ede8; }
+    .tiktok-embed__tag {
+      margin-left: auto; background: var(--red); color: #fff;
+      font-size: 9px; font-weight: 700; padding: 3px 8px; border-radius: 50px;
+    }
+    .tiktok-embed__screen {
+      height: 120px; background: linear-gradient(160deg, #0d0820 0%, #1a1040 50%, #0d1530 100%);
+      display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;
+    }
+    .tiktok-embed__play {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: rgba(255,255,255,.15); border: 2px solid rgba(255,255,255,.3);
+      display: flex; align-items: center; justify-content: center; font-size: 18px;
+      position: relative; z-index: 2;
+    }
+    .tiktok-embed__deco { position: absolute; font-size: 30px; opacity: .08; }
+    .tiktok-embed__caption { padding: 10px 12px; font-size: 10px; color: #666; line-height: 1.55; }
+    .tiktok-embed__caption strong { color: #aaa; }
+    .brands-title { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: #2a2a2a; margin-bottom: 8px; }
+    .brands { display: flex; flex-wrap: wrap; gap: 6px; }
+    .brand {
+      background: rgba(255,255,255,.04); border: 1px solid #1a1a1a;
+      border-radius: 50px; font-size: 10px; color: #555; padding: 4px 10px;
+      transition: border-color .2s;
+    }
+    .brand:hover { border-color: #2a2a2a; color: #777; }
+
+    /* ════════════════════════════════════════
+       OFFER / MEMBRESÍA
+    ════════════════════════════════════════ */
+    .offer-sec {
+      background: #fff; border-top: 1px solid #ede9e2; padding: 30px var(--pad-x);
+    }
+    .offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .offer-item {
+      background: var(--cream); border: 1px solid #ede9e2;
+      border-radius: 10px; padding: 12px 11px;
+      display: flex; gap: 9px; align-items: flex-start;
+      transition: transform .2s, box-shadow .2s; min-height: 72px;
+    }
+    .offer-item:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,.07); }
+    .offer-item__ico { font-size: 20px; flex-shrink: 0; }
+    .offer-item__t { font-size: 11px; font-weight: 700; color: var(--dark); line-height: 1.3; margin-bottom: 2px; }
+    .offer-item__d { font-size: 10px; color: #aaa; line-height: 1.4; }
+    .archer {
+      background: linear-gradient(135deg, var(--dark) 0%, #2a1840 100%);
+      border-radius: 10px; padding: 13px 14px;
+      display: flex; gap: 11px; align-items: flex-start;
+    }
+    .archer__ico { font-size: 20px; flex-shrink: 0; }
+    .archer__t { font-size: 12px; font-weight: 700; color: #fff; margin-bottom: 3px; }
+    .archer__d { font-size: 10px; color: #666; line-height: 1.55; }
+
+    /* ════════════════════════════════════════
+       PRICE SECTION
+    ════════════════════════════════════════ */
+    .price-sec {
+      background: var(--red); padding: 36px var(--pad-x);
+      position: relative; overflow: hidden; text-align: center;
+    }
+    .price-sec__d1 { position: absolute; bottom: -50px; right: -50px; width: 180px; height: 180px; border-radius: 50%; background: rgba(0,0,0,.15); pointer-events: none; }
+    .price-sec__d2 { position: absolute; top: -60px; left: -60px; width: 150px; height: 150px; border-radius: 50%; background: rgba(255,255,255,.04); pointer-events: none; }
+    .price-sec__star { position: absolute; color: rgba(255,255,255,.12); pointer-events: none; animation: twinkle 3s ease-in-out infinite; }
+    .urgency {
+      background: rgba(0,0,0,.28); border: 1px solid rgba(255,255,255,.12);
+      border-radius: 12px; padding: 15px; margin-bottom: 20px; position: relative; z-index: 1;
+    }
+    .urgency__top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .urgency__fire { font-size: 20px; animation: shake 2s ease-in-out infinite; }
+    .urgency__title { font-family: var(--font-sans); font-size: 14px; font-weight: 800; color: #fff; text-align: left; line-height: 1.2; }
+    .urgency__sub { font-size: 10px; color: rgba(255,255,255,.6); text-align: left; }
+    .urgency__spots {
+      background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1);
+      border-radius: 8px; padding: 10px 12px;
+      display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;
+    }
+    .urgency__spots-l { text-align: left; }
+    .urgency__spots-lbl { font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,.45); margin-bottom: 3px; }
+    .urgency__spots-n { font-family: var(--font-sans); font-size: 24px; font-weight: 800; color: var(--yellow); line-height: 1; }
+    .urgency__spots-s { font-size: 9px; color: rgba(255,255,255,.35); margin-top: 2px; }
+    .urgency__bar-wrap { flex: 1; margin-left: 14px; }
+    .urgency__bar-track { height: 6px; background: rgba(255,255,255,.1); border-radius: 50px; overflow: hidden; margin-bottom: 4px; }
+    .urgency__bar-fill { height: 100%; width: 73%; background: linear-gradient(90deg, var(--yellow), #e8c840); border-radius: 50px; }
+    .urgency__bar-taken { font-size: 9px; color: rgba(255,255,255,.35); text-align: right; }
+    .webinar-row {
+      background: rgba(0,0,0,.2); border: 1px solid rgba(255,255,255,.08);
+      border-radius: 8px; padding: 10px 12px; display: flex; gap: 8px; align-items: center;
+    }
+    .webinar-row__ico { font-size: 15px; flex-shrink: 0; }
+    .webinar-row__t { font-size: 10px; font-weight: 700; color: #fff; margin-bottom: 2px; text-align: left; }
+    .webinar-row__times { font-size: 11px; color: var(--yellow); font-weight: 700; text-align: left; }
+    .webinar-row__s { font-size: 9px; color: rgba(255,255,255,.4); margin-top: 2px; text-align: left; }
+    .price-sec__tag {
+      display: inline-block; background: rgba(0,0,0,.25); border: 1px solid rgba(255,255,255,.18);
+      border-radius: 50px; padding: 5px 14px; font-size: 9px; letter-spacing: 2px;
+      color: rgba(255,255,255,.8); text-transform: uppercase; margin-bottom: 14px; position: relative; z-index: 1;
+    }
+    .price-sec__amount { font-family: var(--font-serif); font-size: clamp(60px, 16vw, 72px); font-weight: 900; color: #fff; line-height: 1; position: relative; z-index: 1; }
+    .price-sec__usd { font-size: 24px; color: rgba(255,255,255,.7); vertical-align: top; margin-top: 14px; display: inline-block; }
+    .price-sec__period { font-size: 12px; color: rgba(255,255,255,.7); margin: 6px 0 3px; }
+    .price-sec__day { font-size: 12px; color: var(--yellow); font-weight: 700; margin-bottom: 22px; }
+    .guarantees { display: flex; gap: 7px; margin-bottom: 20px; }
+    .guar {
+      flex: 1; background: rgba(0,0,0,.2); border: 1px solid rgba(255,255,255,.1);
+      border-radius: 9px; padding: 10px 6px; text-align: center;
+    }
+    .guar__ico { font-size: 15px; margin-bottom: 4px; }
+    .guar__t { font-size: 10px; font-weight: 700; color: #fff; margin-bottom: 2px; }
+    .guar__d { font-size: 9px; color: rgba(255,255,255,.4); line-height: 1.4; }
+    .price-btn {
+      background: #fff; color: var(--red);
+      font-size: 13px; font-weight: 800;
+      padding: 15px 24px; border-radius: 50px; border: none;
+      width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px;
+      margin-bottom: 10px; transition: transform .15s, box-shadow .15s;
+      min-height: 52px;
+    }
+    .price-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+    .price-btn__ico {
+      width: 22px; height: 22px; background: #25D366; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 800; color: #fff; flex-shrink: 0;
+    }
+    .price-sec__note { font-size: 10px; color: rgba(255,255,255,.3); }
+
+    /* ════════════════════════════════════════
+       FAQ
+    ════════════════════════════════════════ */
+    .faq-sec { background: var(--cream); padding: 30px var(--pad-x); }
+    .faq { display: flex; flex-direction: column; gap: 7px; margin-top: 18px; }
+    .faq-item {
+      background: #fff; border: 1px solid #ede9e2;
+      border-radius: 10px; overflow: hidden; transition: box-shadow .2s;
+    }
+    .faq-item.is-open { box-shadow: 0 4px 14px rgba(0,0,0,.07); }
+    .faq-item__q {
+      padding: 13px 16px; font-size: 12px; font-weight: 600; color: #777;
+      cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+      user-select: none; transition: color .2s; min-height: 48px;
+    }
+    .faq-item__q:hover { color: var(--dark); }
+    .faq-item__arr { font-size: 10px; color: #ddd; transition: transform .25s; flex-shrink: 0; margin-left: 8px; }
+    .faq-item__body { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+    .faq-item__inner { padding: 0 16px 14px; font-size: 11px; color: #888; line-height: 1.75; border-top: 1px solid #f5f0ea; }
+    .faq-item__inner strong { color: var(--dark); font-weight: 600; }
+    .faq-item.is-open .faq-item__arr { transform: rotate(180deg); color: var(--red); }
+    .faq-item.is-open .faq-item__q { color: var(--dark); }
+    .faq-item.is-open .faq-item__body { max-height: 300px; }
+
+    /* ════════════════════════════════════════
+       FOOTER
+    ════════════════════════════════════════ */
+    .footer { background: var(--dark); padding: 26px var(--pad-x); text-align: center; }
+    .footer__logo { height: 55px; width: auto; opacity: .45; filter: brightness(0) invert(1); margin: 0 auto 10px; }
+    .footer__sub { font-size: 9px; color: #2a2a2a; letter-spacing: 1.2px; text-transform: uppercase; }
+
+    /* ════════════════════════════════════════
+       RESPONSIVE
+    ════════════════════════════════════════ */
+    @media (max-width: 480px) {
+      :root { --pad-x: 16px; }
+      .hero__h1-big { font-size: 36px; }
+      .offer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 481px) {
+      .page { box-shadow: 0 0 60px rgba(0,0,0,.15); }
+    }
+
+    /* ════════════════════════════════════════
+       FOCUS VISIBLE (accessibility)
+    ════════════════════════════════════════ */
+    :focus-visible {
+      outline: 2px solid var(--lila);
+      outline-offset: 2px;
+    }
+
+    /* Reduce motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<div class="page">
+
+  <!-- ════════ FLOATING CTA ════════ -->
+  <div class="fcta" role="complementary" aria-label="Contacto rápido">
+    <button class="fcta__btn" onclick="openWA('float')" aria-label="Escribir por WhatsApp">
+      <span class="fcta__ico" aria-hidden="true">W</span>
+      Aparta tu lugar — solo quedan 4
+    </button>
+    <div class="fcta__note">Webinar gratis · Lun–Vie 12pm y 8pm · @travelezviajes</div>
+  </div>
+
+  <!-- ════════ NAV ════════ -->
+  <header>
+    <nav class="nav" role="navigation" aria-label="Navegación principal">
+      <div class="nav__logo">
+        <div class="nav__wordmark">travel<span>ez</span></div>
+        <div class="nav__sep" aria-hidden="true"></div>
+        <div class="nav__sub">The Travel Coven</div>
+      </div>
+      <button class="nav__btn" onclick="openWA('nav')" aria-label="Únete al Travel Coven">Únete ✨</button>
+    </nav>
+  </header>
+
+  <!-- ════════ HERO ════════ -->
+  <main>
+  <section class="hero" aria-label="Propuesta principal">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__stars" id="starField" aria-hidden="true"></div>
+    <div class="hero__circle hero__circle--1" aria-hidden="true"></div>
+    <div class="hero__circle hero__circle--2" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="hero__trust" aria-label="Respaldado por">
+        <span class="hero__trust-dot" aria-hidden="true"></span>
+        <span class="hero__trust-txt">Archer Travel · 70+ años · Evolution Travel</span>
+      </div>
+
+      <span class="hero__eyebrow">Certifícate · Crea contenido · Genera ingresos</span>
+
+      <h1 class="hero__h1">
+        <span class="hero__h1-sm">Tu pasión por los viajes</span>
+        <span class="hero__h1-big">puede<br><em>pagarte.</em></span>
+      </h1>
+
+      <div class="hero__proof" aria-label="Testimonio destacado">
+        <div class="hero__proof-av" aria-hidden="true">CG</div>
+        <p class="hero__proof-txt"><strong>"Vendí mi primer crucero en la primera semana."</strong><br>— Cris G., Travel Coven · Monterrey</p>
+      </div>
+
+      <div class="hero__btns">
+        <button class="hero__btn-main" onclick="openWA('hero-main')" aria-label="Contactar a Macy por WhatsApp">
+          <span class="hero__btn-ico" aria-hidden="true">W</span>
+          Escríbeme y te cuento todo
+        </button>
+        <button class="hero__btn-ghost" onclick="scrollToSection('section-testimonios')" aria-label="Ver resultados reales">
+          <span class="hero__btn-arrow" aria-hidden="true">↓</span>
+          Ver resultados reales del Coven
+        </button>
+      </div>
+      <p class="hero__micro">Sin compromiso · Respondo en menos de 2 hrs</p>
+    </div>
+
+    <div class="hero__photo" aria-hidden="true">
+      <div class="hero__photo-grad"></div>
+      <div class="hero__avatar-zone">
+        <div class="hero__avatar-ring">
+          <div class="hero__avatar">
+            <!-- REPLACE: <img src="foto-macy.jpg" alt="Macy — Travel Bestie" loading="eager"> -->
+            M
+          </div>
+        </div>
+        <p class="hero__avatar-lbl">📸 Foto de Macy aquí</p>
+      </div>
+      <div class="hero__deco-float">
+        <div class="hero__deco-item"><span>✈</span> Trabajo remoto</div>
+        <div class="hero__deco-item"><span>💰</span> 5+ ingresos</div>
+        <div class="hero__deco-item"><span>🔮</span> Travel Coven</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ WAVE TRANSITION ════════ -->
+  <div class="hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 420 48" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="height:48px;">
+      <path d="M0,0 L420,0 L420,20 Q350,48 210,38 Q70,28 0,48 Z" fill="#1C1225"/>
+      <path d="M0,16 Q105,44 210,36 Q315,28 420,44 L420,48 L0,48 Z" fill="#FAF7F2"/>
+    </svg>
+  </div>
+
+  <!-- ════════ BRIDGE ════════ -->
+  <div class="bridge" id="section-testimonios">
+    <div class="bridge__inner" aria-hidden="true">
+      <div class="bridge__line"></div>
+      <span class="bridge__text">Y esto no es solo teoría — el Coven ya está generando resultados reales</span>
+      <div class="bridge__line bridge__line--right"></div>
+    </div>
+  </div>
+
+  <!-- ════════ TICKER ════════ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__inner">
+      <span class="ticker__item">Cruceros</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Disney</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Europa</span><span class="ticker__dot"></span>
+      <span class="ticker__item">TikTok Shop</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Amazon</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Holafly</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Marca Personal</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Travel Coven</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Cruceros</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Disney</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Europa</span><span class="ticker__dot"></span>
+      <span class="ticker__item">TikTok Shop</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Amazon</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Holafly</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Marca Personal</span><span class="ticker__dot"></span>
+      <span class="ticker__item">Travel Coven</span><span class="ticker__dot"></span>
+    </div>
+  </div>
+
+  <!-- ════════ STATS ════════ -->
+  <div class="stats" role="list" aria-label="Métricas clave">
+    <div class="stat" role="listitem"><div class="stat__num">9</div><div class="stat__lbl">USD/mes<br>membresía</div></div>
+    <div class="stat" role="listitem"><div class="stat__num">5+</div><div class="stat__lbl">fuentes de<br>ingreso</div></div>
+    <div class="stat" role="listitem"><div class="stat__num">9</div><div class="stat__lbl">años de<br>mentoría</div></div>
+    <div class="stat" role="listitem"><div class="stat__num">24h</div><div class="stat__lbl">activa y<br>vendiendo</div></div>
+  </div>
+
+  <!-- ════════ TRANSFORMACIONES ════════ -->
+  <section class="pain-sec" aria-label="Transformaciones del Coven">
+    <span class="pain-sec__sticker" style="top:10px;right:12px;transform:rotate(12deg)" aria-hidden="true">✦</span>
+    <span class="pain-sec__sticker" style="bottom:16px;left:8px;transform:rotate(-8deg)" aria-hidden="true">🔮</span>
+    <span class="sec__tag">¿Te suena familiar?</span>
+    <h2 class="sec__h2">Esto cambia<br>con el <em>Coven.</em></h2>
+    <div class="pain-cards">
+      <article class="pain-card"><div class="pain-card__top"><span class="pain-card__ico" aria-hidden="true">😔</span><p class="pain-card__before">"Organizo todos los viajes del grupo y no cobro nada."</p></div><div class="pain-card__bot"><div class="pain-card__check" aria-hidden="true">✦</div><p class="pain-card__after">Cobras comisión en cada crucero y paquete que reservas.</p></div></article>
+      <article class="pain-card"><div class="pain-card__top"><span class="pain-card__ico" aria-hidden="true">😔</span><p class="pain-card__before">"Creo contenido de viajes pero el algoritmo es el único que gana."</p></div><div class="pain-card__bot"><div class="pain-card__check" aria-hidden="true">✦</div><p class="pain-card__after">Tu contenido genera ingresos de 5 fuentes mientras duermes.</p></div></article>
+      <article class="pain-card"><div class="pain-card__top"><span class="pain-card__ico" aria-hidden="true">😔</span><p class="pain-card__before">"Tengo talento pero no sé cómo convertirlo en algo que pague."</p></div><div class="pain-card__bot"><div class="pain-card__check" aria-hidden="true">✦</div><p class="pain-card__after">Marca personal, clientes y agenda propia. Trabajas desde donde quieras.</p></div></article>
+      <article class="pain-card"><div class="pain-card__top"><span class="pain-card__ico" aria-hidden="true">😔</span><p class="pain-card__before">"Quiero más para mi vida pero no sé por dónde empezar."</p></div><div class="pain-card__bot"><div class="pain-card__check" aria-hidden="true">✦</div><p class="pain-card__after">Empiezas con 1 hora al día. Pronto tienes clientes, contenido y una comunidad.</p></div></article>
+    </div>
+  </section>
+
+  <!-- ════════ TESTIMONIOS ════════ -->
+  <section class="testi-sec" aria-label="Testimonios reales">
+    <span class="sec__tag">El Coven habla por sí solo</span>
+    <h2 class="sec__h2">Resultados <em>reales.</em></h2>
+
+    <div class="wa-strip" aria-label="Mensajes de WhatsApp reales">
+      <div class="wa-card"><div class="wa-card__bar"></div><div class="wa-card__inner"><div class="wa-card__head"><div class="wa-card__av" style="background:linear-gradient(135deg,#C41E1E,#e85555)">CG</div><span class="wa-card__name">Cris G.</span><span class="wa-card__city">· Monterrey</span></div><div class="wa-card__bubble">🚢 ¡Macy! ¡Cerré mi primera reserva de crucero! No lo puedo creer, pensé que tardaría meses 😭✨<div class="wa-card__time">hace 3 semanas · ✓✓</div></div></div></div>
+      <div class="wa-card"><div class="wa-card__bar"></div><div class="wa-card__inner"><div class="wa-card__head"><div class="wa-card__av" style="background:linear-gradient(135deg,#B39DDB,#5B8FA8)">YS</div><span class="wa-card__name">Yess S.</span><span class="wa-card__city">· CDMX</span></div><div class="wa-card__bubble">🏰 ¡Esta semana cerré 3 paquetes Disney! La mentoría de contenido lo cambió todo, empecé a atraer clientes sola 🎉<div class="wa-card__time">hace 1 semana · ✓✓</div></div></div></div>
+      <div class="wa-card"><div class="wa-card__bar"></div><div class="wa-card__inner"><div class="wa-card__head"><div class="wa-card__av" style="background:linear-gradient(135deg,#C8960A,#e8a020)">CH</div><span class="wa-card__name">Chelito R.</span><span class="wa-card__city">· Guadalajara</span></div><div class="wa-card__bubble">🌊 ¡Llegamos a 300 agentes en el equipo! Gracias Macy por enseñarme a liderar. Esto es real 🔥💪<div class="wa-card__time">hace 2 días · ✓✓</div></div></div></div>
+    </div>
+
+    <div class="testi-grid" style="margin-top:20px;">
+      <article class="tcard">
+        <div class="tcard__stripe tcard__stripe--r"></div>
+        <div class="tcard__head"><div class="tcard__av tcard__av--r">CG</div><div><div class="tcard__name">Cris G.</div><div class="tcard__role">Agente Travel Coven · Monterrey, NL</div><span class="tcard__tag tcard__tag--r">✈ Viajes generales</span></div></div>
+        <div class="stars" aria-label="5 estrellas"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+        <p class="tcard__txt">"Empecé sin saber nada de viajes. En mi primer mes vendí un crucero y recuperé toda mi inversión. La mentoría va más allá de la certificación — Macy me enseñó a crear contenido, armar mi marca y monetizarla de más de una forma."</p>
+        <div class="tcard__result"><span class="tcard__result-ico">🏆</span><div><div class="tcard__result-t">Recuperó su inversión en el primer mes</div><div class="tcard__result-s">Primera venta: crucero · Monterrey</div></div></div>
+      </article>
+      <article class="tcard">
+        <div class="tcard__stripe tcard__stripe--l"></div>
+        <div class="tcard__head"><div class="tcard__av tcard__av--l">YS</div><div><div class="tcard__name">Yess S.</div><div class="tcard__role">Agente Travel Coven · Equipo de 42+ agentes</div><span class="tcard__tag tcard__tag--l">🏰 Especialista Disney</span></div></div>
+        <div class="stars" aria-label="5 estrellas"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+        <p class="tcard__txt">"Siempre fui la que sabía todo de Disney en mi grupo de amigas. Nunca imaginé que ese conocimiento podía convertirse en un negocio real. Con la mentoría aprendí a posicionarme, crear contenido que atrae clientes y cerrar reservas consistentemente."</p>
+        <div class="tcard__result"><span class="tcard__result-ico">⭐</span><div><div class="tcard__result-t">Lidera un equipo de 42+ agentes</div><div class="tcard__result-s">Especialista Disney · Travel Coven</div></div></div>
+      </article>
+      <article class="tcard">
+        <div class="tcard__stripe tcard__stripe--y"></div>
+        <div class="tcard__head"><div class="tcard__av tcard__av--y">CH</div><div><div class="tcard__name">Chelito R.</div><div class="tcard__role">Agente Travel Coven · Equipo de 300+ agentes</div><span class="tcard__tag tcard__tag--y">🌊 Xcaret · Playas · Perú</span></div></div>
+        <div class="stars" aria-label="5 estrellas"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+        <p class="tcard__txt">"Lo que más me sorprendió fue la velocidad. En menos de un año construí un equipo de más de 300 agentes. La diferencia es que Macy no te da solo las herramientas — te enseña a liderar. Si estás pensando en unirte, hazlo. El Coven es real."</p>
+        <div class="tcard__result"><span class="tcard__result-ico">🔥</span><div><div class="tcard__result-t">Lidera un equipo de 300+ agentes</div><div class="tcard__result-s">Especialista Xcaret · Playas · Perú</div></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Bridge testi → Coven -->
+  <div class="sec-bridge">
+    <div class="sec-bridge__inner">
+      <p class="sec-bridge__txt">Cris, Yess y Chelito no son la excepción — son el estándar del Coven. <strong>Esto es lo que construimos juntas.</strong></p>
+    </div>
+  </div>
+
+  <!-- ════════ TRAVEL COVEN ════════ -->
+  <section class="coven-sec" aria-label="The Travel Coven">
+    <div class="coven-sec__d1" aria-hidden="true"></div>
+    <div class="coven-sec__d2" aria-hidden="true"></div>
+    <div class="coven-sec__top">
+      <img class="coven-sec__logo" src="LOGO_the_travel_coven.png" alt="Logo The Travel Coven — luna dorada con rosa de los vientos" width="76" height="76" loading="lazy">
+      <div>
+        <span class="coven-sec__label">Únete a la comunidad</span>
+        <h2 class="coven-sec__title">The Travel<br><em>Coven.</em> 🔮</h2>
+      </div>
+    </div>
+    <p class="coven-sec__body">No es solo un equipo. Es donde las mujeres que aman los viajes <span>convierten esa pasión en libertad financiera</span> — juntas, con mentoría real y construyendo cada una su propia marca.</p>
+    <div class="coven-sec__counter" aria-label="Agentes activas en el Coven">
+      <div class="coven-sec__num" id="cvCount" aria-live="polite">0</div>
+      <div class="coven-sec__num-lbl"><strong>agentes activas en el Coven</strong>y creciendo cada semana 🚀</div>
+    </div>
+    <div class="coven-sec__tags" role="list">
+      <span class="coven-tag" role="listitem">🔮 Comunidad femenina</span>
+      <span class="coven-tag" role="listitem">📲 Marca personal</span>
+      <span class="coven-tag" role="listitem">🎓 Mentoría real</span>
+      <span class="coven-tag" role="listitem">✈ Trabajo remoto</span>
+      <span class="coven-tag" role="listitem">💸 Ingresos múltiples</span>
+    </div>
+  </section>
+
+  <!-- ════════ DESTINOS ════════ -->
+  <div>
+    <div class="dest-bar" aria-hidden="true"><div class="dest-bar__line"></div><span class="dest-bar__txt">Elige tu nicho de especialización</span><div class="dest-bar__line"></div></div>
+    <div class="dest-strip" role="list" aria-label="Nichos de especialización">
+      <div class="dest dest--1" role="listitem" tabindex="0" aria-label="Cruceros"><div class="dest__bg"></div><div class="dest__overlay"></div><div class="dest__content"><span class="dest__emoji" aria-hidden="true">🚢</span><div class="dest__name">Cruceros</div></div></div>
+      <div class="dest dest--2" role="listitem" tabindex="0" aria-label="Disney"><div class="dest__bg"></div><div class="dest__overlay"></div><div class="dest__content"><span class="dest__emoji" aria-hidden="true">🏰</span><div class="dest__name">Disney</div></div></div>
+      <div class="dest dest--3" role="listitem" tabindex="0" aria-label="Europa"><div class="dest__bg"></div><div class="dest__overlay"></div><div class="dest__content"><span class="dest__emoji" aria-hidden="true">🗼</span><div class="dest__name">Europa</div></div></div>
+      <div class="dest dest--4" role="listitem" tabindex="0" aria-label="Playas"><div class="dest__bg"></div><div class="dest__overlay"></div><div class="dest__content"><span class="dest__emoji" aria-hidden="true">🌊</span><div class="dest__name">Playas</div></div></div>
+    </div>
+  </div>
+
+  <!-- ════════ ECOSISTEMA ════════ -->
+  <section class="eco" aria-label="Ecosistema de ingresos">
+    <div class="eco__header">
+      <div class="eco__header-grid" aria-hidden="true"></div>
+      <div class="eco__header-circle" aria-hidden="true"></div>
+      <div class="eco__header-content">
+        <span style="font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:10px;display:block;">El ecosistema completo</span>
+        <h2 class="eco__h">No solo una cert.<br>Un sistema de ingresos<br><span>diseñado para ti.</span></h2>
+        <p class="eco__sub">Mientras otras agencias te certifican y te mandan sola a buscar clientes, yo te construyo un ecosistema desde el primer día.</p>
+      </div>
+    </div>
+    <div class="eco__fade" aria-hidden="true"></div>
+    <div class="eco__body">
+      <div class="eco-label eco-label--main" aria-hidden="true"><div class="eco-label__line"></div><span class="eco-label__txt">⭐ Ingreso principal</span><div class="eco-label__line"></div></div>
+      <div class="mc">
+        <div class="mc__top">
+          <div class="mc__badge">✈ Comisiones de viajes</div>
+          <h3 class="mc__title">Reservas que te pagan directo.</h3>
+          <p class="mc__body">Agente certificada Archer Travel. Comisión directa en cada reserva — sin intermediarios. Tú eliges tu nicho.</p>
+          <div class="mc__commission"><div class="mc__comm-num">15%</div><div class="mc__comm-txt"><strong>Hasta 15% de comisión</strong>sobre el valor total. Un crucero puede generarte ,500–,000 MXN.</div></div>
+          <div class="mc__chips"><span class="mc__chip">🚢 Cruceros</span><span class="mc__chip">🏰 Disney · Universal</span><span class="mc__chip">🗼 Europa</span><span class="mc__chip">🏨 Hoteles</span><span class="mc__chip">✈ Vuelos</span></div>
+        </div>
+      </div>
+      <div class="eco-label eco-label--comp" aria-hidden="true"><div class="eco-label__line"></div><span class="eco-label__txt">+ Ingresos complementarios</span><div class="eco-label__line"></div></div>
+      <p style="font-size:11px;color:#555;line-height:1.65;margin-bottom:11px;">Crecen en paralelo mientras construyes tu audiencia. Toca para ver el detalle.</p>
+      <div class="acc-stack">
+        <div class="acc" id="acc-0">
+          <button class="acc__q" onclick="toggleAcc(0)" aria-expanded="false" aria-controls="acc-body-0"><div class="acc__ico acc__ico--l" aria-hidden="true">🛍</div><div class="acc__main"><div class="acc__name">Afiliados de productos</div><div class="acc__pills"><span class="acc__pill">TikTok Shop</span><span class="acc__pill">Amazon</span><span class="acc__pill">Mercado Libre</span></div></div><span class="acc__arr" aria-hidden="true">▾</span></button>
+          <div class="acc__body" id="acc-body-0" role="region"><div class="acc__inner"><p class="acc__desc">Recomiendas productos de viaje y cobras comisión por cada venta desde tu contenido.</p><div class="acc__how"><div class="acc__dot" style="background:#B39DDB"></div><p class="acc__how-txt"><strong style="color:#B39DDB">Cómo lo potenciamos:</strong> listas "esenciales para crucero" y hauls que convierten naturalmente.</p></div></div></div>
+        </div>
+        <div class="acc" id="acc-1">
+          <button class="acc__q" onclick="toggleAcc(1)" aria-expanded="false" aria-controls="acc-body-1"><div class="acc__ico acc__ico--b" aria-hidden="true">📡</div><div class="acc__main"><div class="acc__name">eSIM + Seguros de viaje</div><div class="acc__pills"><span class="acc__pill">Holafly</span><span class="acc__pill">Seguros AITA</span></div></div><span class="acc__arr" aria-hidden="true">▾</span></button>
+          <div class="acc__body" id="acc-body-1" role="region"><div class="acc__inner"><p class="acc__desc">Códigos de descuento para tus clientes. Comisión recurrente cada vez que los usan.</p><div class="acc__how"><div class="acc__dot" style="background:#5B8FA8"></div><p class="acc__how-txt"><strong style="color:#5B8FA8">Cómo lo potenciamos:</strong> mini-guías de preparación de viaje con productos integrados.</p></div></div></div>
+        </div>
+        <div class="acc" id="acc-2" style="border-color:rgba(179,157,219,.18);background:rgba(179,157,219,.03);">
+          <button class="acc__q" onclick="toggleAcc(2)" aria-expanded="false" aria-controls="acc-body-2"><div class="acc__ico acc__ico--lv" aria-hidden="true">🎥</div><div class="acc__main"><div class="acc__name" style="color:#B39DDB">Marca personal</div><div class="acc__pills"><span class="acc__pill" style="color:#B39DDB;border-color:rgba(179,157,219,.3)">Tu canal · Tu negocio</span></div></div><span class="acc__arr" aria-hidden="true">▾</span></button>
+          <div class="acc__body" id="acc-body-2" role="region"><div class="acc__inner"><p class="acc__desc" style="color:#999;">El canal que multiplica todos los demás ingresos. Clientes, afiliados y Coven en uno.</p><div class="acc__how"><div class="acc__dot" style="background:#B39DDB"></div><p class="acc__how-txt" style="color:#aaa;"><strong style="color:#B39DDB">Cómo lo potenciamos:</strong> 9 años de publicidad digital al servicio de tu marca y voz.</p></div></div></div>
+        </div>
+      </div>
+      <div class="eco-label eco-label--opt" aria-hidden="true"><div class="eco-label__line"></div><span class="eco-label__txt">◇ Ingreso opcional</span><div class="eco-label__line"></div></div>
+      <div class="opt"><div class="opt__ico">💰</div><div><div class="opt__tag">Liderazgo de equipo</div><h3 class="opt__title">Bonos mensuales en dólares</h3><p class="opt__desc">Crece como líder y recibe bonos mensuales en dólares. Completamente opcional.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ════════ PASOS ════════ -->
+  <section class="steps-sec" aria-label="Cómo empezar">
+    <span class="pain-sec__sticker" style="top:12px;right:14px;transform:rotate(18deg)" aria-hidden="true">✦</span>
+    <span class="sec__tag">Cómo empezar</span>
+    <h2 class="sec__h2">3 pasos para<br>tu <em>primer ingreso.</em></h2>
+    <ol class="steps" aria-label="Proceso de incorporación">
+      <div class="steps__line" aria-hidden="true"></div>
+      <li class="step"><div class="step__num step__num--1" aria-hidden="true">1</div><div><div class="step__title">Me escribes por WhatsApp</div><p class="step__body">Mi asistente te hace 3 preguntas rápidas. Tarda 2 minutos.</p></div></li>
+      <li class="step"><div class="step__num step__num--2" aria-hidden="true">2</div><div><div class="step__title">Asistes al webinar gratuito</div><p class="step__body">Te explico el modelo completo: comisiones, afiliados, marca personal y certificación.</p></div></li>
+      <li class="step"><div class="step__num step__num--3" aria-hidden="true">3</div><div><div class="step__title">Activa en menos de 24 hrs</div><p class="step__body">Certificación Archer Travel + bienvenida al Coven + primera sesión de mentoría.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- ════════ MACY ════════ -->
+  <section class="macy-sec" aria-label="Tu mentora Macy">
+    <div class="macy-sec__d1" aria-hidden="true"></div>
+    <div class="macy-sec__d2" aria-hidden="true"></div>
+    <span class="sec__tag sec__tag--lila">Tu mentora</span>
+    <div class="macy-sec__head">
+      <div class="macy-sec__av-wrap">
+        <div class="macy-sec__av">
+          <!-- REPLACE: <img src="foto-macy-perfil.jpg" alt="Macy" loading="lazy"> -->
+          M
+        </div>
+        <div class="macy-sec__av-badge" aria-hidden="true">✈</div>
+      </div>
+      <div>
+        <h2 class="macy-sec__name">Hola, soy<br><em>Macy.</em></h2>
+        <div class="macy-sec__handle">@travelezviajes</div>
+        <div class="macy-sec__role">Travel Bestie · Fundadora del Travel Coven · Mamá de 2 perrhijos 🐾</div>
+      </div>
+    </div>
+    <blockquote class="macy-sec__quote">"Me apasiona viajar y ayudar a otras mujeres a despertar su confianza, reconectar con su talento y monetizar sus pasiones. 9 años en publicidad digital me avalan."</blockquote>
+    <!-- TikTok embed placeholder — REPLACE with actual TikTok embed script -->
+    <div class="tiktok-embed" aria-label="Video de TikTok de @travelezviajes">
+      <div class="tiktok-embed__top">
+        <div class="tiktok-embed__av" aria-hidden="true">M</div>
+        <div class="tiktok-embed__handle">@travelezviajes</div>
+        <span class="tiktok-embed__tag">TikTok</span>
+      </div>
+      <div class="tiktok-embed__screen">
+        <span class="tiktok-embed__deco" style="top:10px;left:30px" aria-hidden="true">✦</span>
+        <span class="tiktok-embed__deco" style="bottom:10px;right:20px" aria-hidden="true">🔮</span>
+        <div class="tiktok-embed__play" aria-label="Reproducir video">▶</div>
+      </div>
+      <p class="tiktok-embed__caption"><strong>@travelezviajes</strong> · Reemplaza este bloque con el embed oficial de TikTok — una línea de código.</p>
+    </div>
+    <p class="brands-title">He trabajado con</p>
+    <div class="brands" role="list" aria-label="Marcas con las que ha trabajado">
+      <span class="brand" role="listitem">OXXO</span><span class="brand" role="listitem">Jumex USA</span><span class="brand" role="listitem">Aeropostale</span><span class="brand" role="listitem">Mary Kay MX</span><span class="brand" role="listitem">Cat Chow</span><span class="brand" role="listitem">Suburbia</span><span class="brand" role="listitem">Coca-Cola</span>
+    </div>
+  </section>
+
+  <!-- ════════ MEMBRESÍA ════════ -->
+  <section class="offer-sec" aria-label="Qué incluye la membresía">
+    <span class="sec__tag">La membresía incluye</span>
+    <h2 class="sec__h2" style="font-size:22px;margin-bottom:14px;">Todo lo que necesitas<br>para <em>crecer.</em></h2>
+    <div class="offer-grid">
+      <div class="offer-item"><span class="offer-item__ico">🎓</span><div><div class="offer-item__t">Certificación oficial</div><div class="offer-item__d">+100 proveedores internacionales</div></div></div>
+      <div class="offer-item"><span class="offer-item__ico">🎯</span><div><div class="offer-item__t">Mentoría 1:1 con Macy</div><div class="offer-item__d">Publicidad, contenido y ventas</div></div></div>
+      <div class="offer-item"><span class="offer-item__ico">📱</span><div><div class="offer-item__t">Soporte 24/7</div><div class="offer-item__d">Grupos WhatsApp del Coven</div></div></div>
+      <div class="offer-item"><span class="offer-item__ico">🎬</span><div><div class="offer-item__t">Academia online</div><div class="offer-item__d">Entrena a tu propio ritmo</div></div></div>
+      <div class="offer-item"><span class="offer-item__ico">💺</span><div><div class="offer-item__t">Tarifas exclusivas</div><div class="offer-item__d">Precios que el público no ve</div></div></div>
+      <div class="offer-item"><span class="offer-item__ico">🏠</span><div><div class="offer-item__t">Libertad total</div><div class="offer-item__d">Sin jefes ni horarios fijos</div></div></div>
+    </div>
+    <div class="archer">
+      <span class="archer__ico">🏛</span>
+      <div><div class="archer__t">Archer Travel Service + Evolution Travel</div><p class="archer__d">70+ años de historia global. La seguridad de una corporación con la calidez de nuestra comunidad.</p></div>
+    </div>
+  </section>
+
+  <!-- ════════ PRECIO ════════ -->
+  <section class="price-sec" aria-label="Precio e inversión">
+    <div class="price-sec__d1" aria-hidden="true"></div>
+    <div class="price-sec__d2" aria-hidden="true"></div>
+    <span class="price-sec__star" style="top:12%;left:6%;font-size:16px;animation-delay:.3s" aria-hidden="true">✦</span>
+    <span class="price-sec__star" style="top:22%;right:8%;font-size:11px;animation-delay:1s" aria-hidden="true">★</span>
+    <span class="price-sec__star" style="bottom:18%;left:12%;font-size:20px;animation-delay:.7s" aria-hidden="true">✦</span>
+    <div class="urgency">
+      <div class="urgency__top">
+        <span class="urgency__fire" aria-hidden="true">🔥</span>
+        <div>
+          <div class="urgency__title">Solo 15 lugares disponibles</div>
+          <div class="urgency__sub">Para garantizar la calidad de la mentoría 1:1</div>
+        </div>
+      </div>
+      <div class="urgency__spots" aria-label="11 de 15 lugares tomados, quedan 4">
+        <div class="urgency__spots-l"><div class="urgency__spots-lbl">Lugares disponibles</div><div class="urgency__spots-n">4</div><div class="urgency__spots-s">de 15 este mes</div></div>
+        <div class="urgency__bar-wrap"><div class="urgency__bar-track"><div class="urgency__bar-fill"></div></div><div class="urgency__bar-taken">11 de 15 tomados</div></div>
+      </div>
+      <div class="webinar-row">
+        <span class="webinar-row__ico" aria-hidden="true">📅</span>
+        <div>
+          <div class="webinar-row__t">Webinars informativos gratuitos</div>
+          <div class="webinar-row__times">Lun–Vie · 12:00 pm y 8:00 pm</div>
+          <div class="webinar-row__s">Escríbeme para apartar tu lugar · Cupo limitado</div>
+        </div>
+      </div>
+    </div>
+    <span class="price-sec__tag">La inversión completa</span>
+    <div class="price-sec__amount"><span class="price-sec__usd">$</span>49</div>
+    <div class="price-sec__period">USD por mes · todo incluido</div>
+    <div class="price-sec__day">= menos de  dólares al día ✦</div>
+    <div class="guarantees" role="list" aria-label="Garantías">
+      <div class="guar" role="listitem"><div class="guar__ico">🛡</div><div class="guar__t">Garantía 10 días</div><div class="guar__d">Te reembolsamos si no te convence.</div></div>
+      <div class="guar" role="listitem"><div class="guar__ico">📋</div><div class="guar__t">Sin contrato</div><div class="guar__d">Cancela cuando quieras.</div></div>
+      <div class="guar" role="listitem"><div class="guar__ico">⚡</div><div class="guar__t">Activa en 24h</div><div class="guar__d">Lista para tu primera venta.</div></div>
+    </div>
+    <button class="price-btn" onclick="openWA('price')" aria-label="Unirse al Travel Coven por WhatsApp">
+      <span class="price-btn__ico" aria-hidden="true">W</span>
+      Aparta tu lugar ahora
+    </button>
+    <p class="price-sec__note">Sin formularios · Sin compromiso · Te respondo yo, Macy</p>
+  </section>
+
+  <!-- ════════ FAQ ════════ -->
+  <section class="faq-sec" aria-label="Preguntas frecuentes">
+    <span class="sec__tag">Dudas frecuentes</span>
+    <h2 class="sec__h2" style="font-size:22px;">Respuestas <em>honestas.</em></h2>
+    <div class="faq" id="faqList">
+      <div class="faq-item"><button class="faq-item__q" onclick="toggleFaq(0)" aria-expanded="false" aria-controls="faq-body-0">¿Necesito experiencia en viajes?<span class="faq-item__arr" aria-hidden="true">▾</span></button><div class="faq-item__body" id="faq-body-0" role="region"><div class="faq-item__inner">Para nada. La certificación de Archer Travel te da todo lo que necesitas. La mayoría del Coven empezó desde cero — yo te acompaño los primeros meses.</div></div></div>
+      <div class="faq-item"><button class="faq-item__q" onclick="toggleFaq(1)" aria-expanded="false" aria-controls="faq-body-1">¿Esto es multinivel?<span class="faq-item__arr" aria-hidden="true">▾</span></button><div class="faq-item__body" id="faq-body-1" role="region"><div class="faq-item__inner">No. Eres agente de viajes certificada con una agencia host real. Tus ganancias principales vienen de tus propias ventas. Construir un equipo es completamente opcional.</div></div></div>
+      <div class="faq-item"><button class="faq-item__q" onclick="toggleFaq(2)" aria-expanded="false" aria-controls="faq-body-2">¿Cuánto puedo ganar realmente?<span class="faq-item__arr" aria-hidden="true">▾</span></button><div class="faq-item__body" id="faq-body-2" role="region"><div class="faq-item__inner"><strong>Depende de ti, pero aquí hay números reales:</strong> una reserva de crucero puede generar entre ,500 y ,000 MXN de comisión. Yess lidera ya un equipo de 42 agentes. Chelito construyó uno de 300. Prometemos las herramientas y el acompañamiento para que sucedan.</div></div></div>
+      <div class="faq-item"><button class="faq-item__q" onclick="toggleFaq(3)" aria-expanded="false" aria-controls="faq-body-3">¿Qué pasa si no vendo nada?<span class="faq-item__arr" aria-hidden="true">▾</span></button><div class="faq-item__body" id="faq-body-3" role="region"><div class="faq-item__inner"><strong>Tienes 10 días de garantía.</strong> Si decides que esto no es para ti, te reembolsamos sin preguntas. Y para que eso no pase: el Coven tiene soporte 24/7, Academia online y mi mentoría directa. Nunca estás sola ante una cotización.</div></div></div>
+      <div class="faq-item"><button class="faq-item__q" onclick="toggleFaq(4)" aria-expanded="false" aria-controls="faq-body-4">¿Cuánto tiempo necesito dedicarle?<span class="faq-item__arr" aria-hidden="true">▾</span></button><div class="faq-item__body" id="faq-body-4" role="region"><div class="faq-item__inner">Puedes empezar con 1–2 horas al día. El modelo funciona part-time mientras tienes otro trabajo o estudias. El contenido que creas trabaja para ti 24/7.</div></div></div>
+      <div class="faq-item"><button class="faq-item__q" onclick="toggleFaq(5)" aria-expanded="false" aria-controls="faq-body-5">¿Cómo son los webinars informativos?<span class="faq-item__arr" aria-hidden="true">▾</span></button><div class="faq-item__body" id="faq-body-5" role="region"><div class="faq-item__inner">Sesiones gratuitas de ~60 minutos por Zoom donde explico el modelo completo: certificación, comisiones, afiliados y marca personal. Cámara apagada, sin presión. <strong>Lunes a viernes a las 12:00 pm y 8:00 pm.</strong> Escríbeme para apartar tu lugar — cupo limitado.</div></div></div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ════════ FOOTER ════════ -->
+  <footer class="footer">
+    <img class="footer__logo" src="LOGO_the_travel_coven.png" alt="The Travel Coven" width="76" height="76" loading="lazy">
+    <p class="footer__sub">travelez.com.mx/agentes · Archer Travel · 2026</p>
+  </footer>
+
+</div><!-- .page -->
+
+<!-- ════════════════════════════════════════
+     JAVASCRIPT — separado y comentado
+════════════════════════════════════════ -->
+<script>
+/* ─────────────────────────────────────────
+   CONFIGURACIÓN — edita solo esta sección
+───────────────────────────────────────── */
+const CONFIG = {
+  waNumber:  '521XXXXXXXXXX',          // ← Reemplaza con el número de WhatsApp de Macy (con código de país, sin +)
+  waMessages: {
+    'nav':        'Hola Macy, vi tu página y me interesa saber cómo ser agente de viajes ✨',
+    'hero-main':  'Hola Macy, vi tu landing y quiero que me cuentes todo sobre el Travel Coven 🔮',
+    'hero-ghost': 'Hola Macy, me interesa el Travel Coven, ¿puedes contarme más?',
+    'price':      'Hola Macy, quiero apartar mi lugar en el Travel Coven 🚀',
+    'float':      'Hola Macy, vi que quedan pocos lugares. ¡Quiero apartar el mío! ✨',
+    'default':    'Hola Macy, vi tu página y me interesa el Travel Coven'
+  },
+  covenCount: 312,   // ← Número de agentes activas (actualiza este número)
+  spotsLeft:  4      // ← Lugares disponibles este mes
+};
+
+/* ─────────────────────────────────────────
+   WHATSAPP — abre chat directo
+───────────────────────────────────────── */
+function openWA(source) {
+  const msg = CONFIG.waMessages[source] || CONFIG.waMessages['default'];
+  const url = 'https://wa.me/' + CONFIG.waNumber + '?text=' + encodeURIComponent(msg);
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
+
+/* ─────────────────────────────────────────
+   SCROLL SUAVE — navega a sección
+───────────────────────────────────────── */
+function scrollToSection(id) {
+  const el = document.getElementById(id);
+  if (el) {
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+/* ─────────────────────────────────────────
+   FAQ ACCORDION
+───────────────────────────────────────── */
+function toggleFaq(index) {
+  const items = document.querySelectorAll('.faq-item');
+  const target = items[index];
+  if (!target) return;
+
+  const isOpen = target.classList.contains('is-open');
+
+  // Cierra todos
+  items.forEach(function(item, i) {
+    item.classList.remove('is-open');
+    const btn = item.querySelector('.faq-item__q');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  });
+
+  // Abre el seleccionado si estaba cerrado
+  if (!isOpen) {
+    target.classList.add('is-open');
+    const btn = target.querySelector('.faq-item__q');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+  }
+}
+
+/* ─────────────────────────────────────────
+   ECOSISTEMA ACCORDION
+───────────────────────────────────────── */
+function toggleAcc(index) {
+  const items = document.querySelectorAll('.acc');
+  const target = items[index];
+  if (!target) return;
+
+  const isOpen = target.classList.contains('is-open');
+
+  // Cierra todos
+  items.forEach(function(item, i) {
+    item.classList.remove('is-open');
+    const btn = item.querySelector('.acc__q');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  });
+
+  // Abre el seleccionado si estaba cerrado
+  if (!isOpen) {
+    target.classList.add('is-open');
+    const btn = target.querySelector('.acc__q');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+  }
+}
+
+/* ─────────────────────────────────────────
+   STAR FIELD — genera campo de estrellas animadas
+───────────────────────────────────────── */
+(function generateStars() {
+  var container = document.getElementById('starField');
+  if (!container) return;
+
+  for (var i = 0; i < 24; i++) {
+    var star = document.createElement('div');
+    var size = Math.random() * 2.5 + 1;
+    star.style.cssText = [
+      'position:absolute',
+      'border-radius:50%',
+      'width:'  + size + 'px',
+      'height:' + size + 'px',
+      'background:rgba(255,255,255,' + (Math.random() * 0.35 + 0.08) + ')',
+      'top:'    + Math.random() * 100 + '%',
+      'left:'   + Math.random() * 100 + '%',
+      'animation:twinkle ' + (2 + Math.random() * 3) + 's ' + Math.random() * 4 + 's ease-in-out infinite'
+    ].join(';');
+    container.appendChild(star);
+  }
+})();
+
+/* ─────────────────────────────────────────
+   COUNTER ANIMADO — agentes activas en el Coven
+   Se activa cuando el elemento entra al viewport
+───────────────────────────────────────── */
+(function initCounter() {
+  var el = document.getElementById('cvCount');
+  if (!el) return;
+
+  function animateCount(target, duration) {
+    var start = 0;
+    var step  = target / (duration / 16);
+    var timer = setInterval(function() {
+      start += step;
+      if (start >= target) {
+        start = target;
+        clearInterval(timer);
+      }
+      el.textContent = Math.floor(start).toLocaleString('es-MX');
+    }, 16);
+  }
+
+  // IntersectionObserver: dispara la animación al hacer scroll al elemento
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          animateCount(CONFIG.covenCount, 1600);
+          observer.disconnect();
+        }
+      });
+    }, { threshold: 0.4 });
+    observer.observe(el.parentElement);
+  } else {
+    // Fallback para browsers sin IntersectionObserver
+    el.textContent = CONFIG.covenCount.toLocaleString('es-MX');
+  }
+})();
+
+/* ─────────────────────────────────────────
+   DESTINATION STRIP — soporte táctil para expandir
+───────────────────────────────────────── */
+(function initDestinations() {
+  var dests = document.querySelectorAll('.dest');
+  dests.forEach(function(dest) {
+    dest.addEventListener('touchstart', function() {
+      dests.forEach(function(d) { d.style.flex = '1'; });
+      dest.style.flex = '1.7';
+    }, { passive: true });
+
+    // Keyboard accessibility
+    dest.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        dests.forEach(function(d) { d.style.flex = '1'; });
+        dest.style.flex = '1.7';
+        e.preventDefault();
+      }
+    });
+  });
+})();
+
+/* ─────────────────────────────────────────
+   SCROLL ANIMATIONS — fade-up al entrar al viewport
+───────────────────────────────────────── */
+(function initScrollAnimations() {
+  if (!('IntersectionObserver' in window)) return;
+
+  var animatables = document.querySelectorAll('.pain-card, .tcard, .wa-card, .offer-item');
+
+  animatables.forEach(function(el) {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(16px)';
+    el.style.transition = 'opacity .5s ease, transform .5s ease';
+  });
+
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+  animatables.forEach(function(el) { observer.observe(el); });
+})();
+
+/* ─────────────────────────────────────────
+   SPOTS COUNTER — actualiza el número de lugares
+   (tu novio puede conectar esto a un backend/CMS)
+───────────────────────────────────────── */
+(function updateSpots() {
+  var spotsEl = document.querySelector('.urgency__spots-n');
+  var floatBtn = document.querySelector('.fcta__btn');
+  if (spotsEl && CONFIG.spotsLeft !== undefined) {
+    spotsEl.textContent = CONFIG.spotsLeft;
+  }
+  if (floatBtn && CONFIG.spotsLeft !== undefined) {
+    floatBtn.querySelector('span:last-child') && 
+    (floatBtn.textContent = '');
+    // Re-build btn text safely
+    var ico = document.createElement('span');
+    ico.className = 'fcta__ico';
+    ico.textContent = 'W';
+    floatBtn.appendChild(ico);
+    floatBtn.appendChild(document.createTextNode(' Aparta tu lugar — solo quedan ' + CONFIG.spotsLeft));
+  }
+})();
+</script>
+
+</body>
+</html>
